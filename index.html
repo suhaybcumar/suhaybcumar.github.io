@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suhaib Omar | CNS & IT Engineer</title>
+<meta name="description" content="Suhaib Omar is a CNS engineer and ICT professional working on aviation communication systems, network infrastructure and technical operations.">
+<meta name="theme-color" content="#0e2740">
+<meta property="og:title" content="Suhaib Omar | CNS & IT Engineer">
+<meta property="og:description" content="Aviation communication, navigation and surveillance engineering, built on an IT and network foundation.">
+<meta property="og:image" content="images/photo4.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230e2740'/%3E%3Cpath d='M14 46h36M32 14v32M22 24l10-10 10 10' stroke='%23f3d55b' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Suhaib Omar","jobTitle":"CNS Engineer","description":"CNS engineer and ICT professional in aviation communications and network systems."}
+</script>
+<style>
+:root{
+  --paper:#e9edef;
+  --paper-hi:#f6f8f9;
+  --ink:#0e2740;
+  --ink-soft:#44596d;
+  --rule:#b9c5cd;
+  --orange:#c9480b;
+  --strip-y:#f3d55b;
+  --strip-b:#bcd6ea;
+  --strip-p:#f0c3bf;
+  --display:"Barlow Condensed","Arial Narrow","Roboto Condensed",Impact,sans-serif;
+  --body:"Barlow",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:2px}
+.skip{position:absolute;left:12px;top:-60px;background:var(--ink);color:#fff;padding:10px 16px;z-index:10;border-radius:6px}
+.skip:focus{top:12px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+
+/* header */
+.top{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:22px 0}
+.mark{font-family:var(--display);font-weight:700;font-size:24px;letter-spacing:.01em;text-decoration:none}
+.top nav{display:flex;gap:28px;font-size:16px;font-weight:500}
+.top nav a{text-decoration:none;color:var(--ink-soft);padding:4px 0;border-bottom:2px solid transparent}
+.top nav a:hover{color:var(--ink);border-bottom-color:var(--orange)}
+/* taxiway centreline: solid yellow with a dashed twin */
+.taxi{height:10px;background:
+  linear-gradient(var(--strip-y),var(--strip-y)) 0 0/100% 3px no-repeat,
+  repeating-linear-gradient(90deg,var(--strip-y) 0 28px,transparent 28px 44px) 0 7px/100% 3px no-repeat}
+
+/* hero */
+.hero{padding:72px 0 0}
+.hero h1{font-family:var(--display);font-weight:700;font-size:clamp(72px,15.5vw,196px);line-height:.86;letter-spacing:-.018em;margin:0 0 36px}
+.hero-row{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end;margin-bottom:56px}
+.hero-row .tag{font-family:var(--display);font-weight:600;font-size:clamp(28px,3.4vw,44px);line-height:1.08;margin:0}
+.hero-row .lead{margin:0 0 10px;color:var(--ink-soft);max-width:34em;font-size:19px}
+.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;padding:13px 22px;border-radius:6px;font-weight:600;font-size:16px;text-decoration:none;border:2px solid var(--ink);transition:background .15s,color .15s}
+.btn.solid{background:var(--orange);border-color:var(--orange);color:#fff}
+.btn.solid:hover{background:#a53a08;border-color:#a53a08}
+.btn.line:hover{background:var(--ink);color:#fff}
+.banner{margin:0}
+.banner img{width:100%;height:auto;aspect-ratio:21/9;object-fit:cover;object-position:50% 68%;border-radius:4px}
+.banner figcaption{display:flex;justify-content:space-between;gap:20px;padding:12px 0 0;font-size:14px;color:var(--ink-soft)}
+
+/* sections */
+section{padding:112px 0 0}
+h2{font-family:var(--display);font-weight:700;font-size:clamp(40px,5.6vw,68px);line-height:.98;letter-spacing:-.01em;margin:0 0 40px;max-width:15em}
+h3{font-family:var(--display);font-weight:700;margin:0}
+
+/* about */
+.about{display:grid;grid-template-columns:minmax(240px,.7fr) 1.3fr;gap:72px;align-items:start}
+.about .portrait{margin:0;position:relative}
+.about .portrait img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 22%;border-radius:4px}
+.about .portrait:after{content:"";position:absolute;inset:14px -14px -14px 14px;border:2px solid var(--ink);border-radius:4px;z-index:-1}
+.about p{margin:0 0 20px;max-width:36em}
+.about p.big{font-family:var(--display);font-weight:600;font-size:clamp(26px,3vw,36px);line-height:1.18;color:var(--ink);max-width:24em;margin-bottom:28px}
+.about p:not(.big){color:var(--ink-soft)}
+
+/* expertise */
+.expertise{border-top:3px solid var(--ink)}
+.row{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;padding:26px 0;border-bottom:1px solid var(--rule)}
+.row h3{font-size:clamp(28px,3vw,38px);line-height:1.05}
+.row p{margin:0;color:var(--ink-soft);max-width:38em}
+.row{position:relative}
+.row.cns:before{content:"";position:absolute;left:-16px;top:0;bottom:-1px;width:6px;background:var(--strip-y)}
+
+/* experience: flight strips */
+.strips{display:grid;gap:14px;max-width:980px}
+.strip{display:grid;grid-template-columns:128px 1fr;background:var(--c);border:2px solid var(--ink);border-radius:4px;box-shadow:6px 6px 0 var(--ink);overflow:hidden}
+.strip.y{--c:var(--strip-y)}
+.strip.b{--c:var(--strip-b)}
+.strip.p{--c:var(--strip-p)}
+.stub{display:flex;align-items:center;justify-content:center;text-align:center;padding:18px 12px;border-right:2px dashed var(--ink);font-family:var(--mono);font-weight:500;font-size:14px;line-height:1.3;background:rgba(14,39,64,.08)}
+.strip-body{padding:20px 26px 22px}
+.strip-body h3{font-size:clamp(25px,2.6vw,32px);line-height:1.08;margin-bottom:8px}
+.strip-body p{margin:0 0 16px;font-size:16.5px;max-width:40em}
+.fields{display:flex;flex-wrap:wrap;gap:0;border:1.5px solid var(--ink);width:fit-content;max-width:100%;background:rgba(255,255,255,.55)}
+.fields span{font-family:var(--mono);font-weight:500;font-size:13px;padding:5px 12px}
+.fields span+span{border-left:1.5px solid var(--ink)}
+.js .strip{opacity:0;transform:translateX(-56px)}
+.js .strips.in .strip{opacity:1;transform:none;transition:opacity .5s ease,transform .55s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i)*.16s)}
+
+/* on the job */
+.bench{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}
+.bench figure{margin:0}
+.bench img{width:100%;height:auto;object-fit:cover;border-radius:4px}
+.bench .a{grid-column:span 7}
+.bench .a img{aspect-ratio:16/10}
+.bench .stack{grid-column:span 5;display:grid;gap:18px}
+.bench .stack img{aspect-ratio:16/9.2}
+.bench figcaption{padding:10px 0 0;font-size:15px;color:var(--ink-soft)}
+.bench figcaption b{color:var(--ink);font-weight:600}
+
+/* skills */
+.skillgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:48px}
+.skillgrid h3{font-size:28px;padding-bottom:10px;border-bottom:3px solid var(--ink);margin-bottom:14px}
+.skillgrid ul{list-style:none;margin:0;padding:0}
+.skillgrid li{padding:8px 0;border-bottom:1px solid var(--rule);font-size:17px}
+.certs{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:56px}
+.cert{display:flex;align-items:center;gap:14px;padding:16px 22px;background:var(--paper-hi);border:2px solid var(--ink);border-radius:4px}
+.cert b{font-family:var(--display);font-size:32px;line-height:1}
+.cert span{font-size:14px;color:var(--ink-soft);line-height:1.25}
+
+/* contact */
+.contact-band{margin-top:120px;background:var(--ink);color:#fff;padding:96px 0 0}
+.contact-band .wrap.cols{display:grid;grid-template-columns:1.3fr 1fr;gap:56px;align-items:end;padding-bottom:84px}
+.contact-band h2{color:#fff;margin:0;font-size:clamp(54px,9vw,128px);line-height:.88}
+.contact-band p{margin:0 0 24px;color:#c3d1dd;max-width:28em}
+.contact-band .btn.line{border-color:#fff;color:#fff}
+.contact-band .btn.line:hover{background:#fff;color:var(--ink)}
+.contact-band :focus-visible{outline-color:var(--strip-y)}
+.foot{border-top:1px solid #29435b;padding:22px 0;font-size:14px;color:#9fb2c2}
+.foot .wrap{display:flex;justify-content:space-between;gap:20px;align-items:center}
+
+@media (max-width:900px){
+  body{font-size:17px}
+  section{padding-top:84px}
+  .hero{padding-top:48px}
+  .hero-row{grid-template-columns:1fr;gap:20px}
+  .about{grid-template-columns:1fr;gap:48px}
+  .about .portrait{max-width:420px;margin-right:14px}
+  .row{grid-template-columns:1fr;gap:8px}
+  .skillgrid{grid-template-columns:1fr;gap:36px}
+  .bench .a,.bench .stack{grid-column:1/-1}
+  .contact-band .wrap.cols{grid-template-columns:1fr;gap:32px}
+  .top nav{gap:18px;font-size:15px}
+}
+@media (max-width:620px){
+  .wrap{padding:0 20px}
+  .top{flex-direction:column;align-items:flex-start;gap:12px}
+  .top nav{flex-wrap:wrap;gap:6px 18px}
+  .banner img{aspect-ratio:4/3;object-position:30% 50%}
+  .banner figcaption{flex-direction:column;gap:2px}
+  .strip{grid-template-columns:1fr;box-shadow:4px 4px 0 var(--ink)}
+  .stub{justify-content:flex-start;border-right:0;border-bottom:2px dashed var(--ink);padding:8px 20px}
+  .strip-body{padding:16px 20px 20px}
+  .foot .wrap{flex-direction:column;align-items:flex-start;gap:4px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .strip{opacity:1;transform:none}
+  .js .strips.in .strip{transition:none}
+}
+@media print{
+  .top nav,.taxi,.actions{display:none}
+  .js .strip{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="wrap">
+  <header class="top">
+    <a class="mark" href="#home">Suhaib Omar</a>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#expertise">Expertise</a>
+      <a href="#experience">Experience</a>
+      <a href="#work">On the job</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <div class="taxi" aria-hidden="true"></div>
+</div>
+
+<main id="main">
+  <div class="wrap">
+    <section class="hero" id="home">
+      <h1>Suhaib Omar</h1>
+      <div class="hero-row">
+        <p class="tag">CNS engineer in civil aviation, with an IT and networking foundation.</p>
+        <div>
+          <p class="lead">I keep aviation communication, navigation and surveillance systems running, and I bring years of network, infrastructure and software experience to that work.</p>
+          <div class="actions">
+            <a class="btn solid" href="#experience">See my experience</a>
+            <a class="btn line" href="#contact">Get in touch</a>
+          </div>
+        </div>
+      </div>
+      <figure class="banner">
+        <img src="images/photo4.jpg" width="1536" height="708" alt="Suhaib Omar by a large window overlooking an airport apron with parked aircraft">
+        <figcaption><span>At the airport</span><span>Aviation environment</span></figcaption>
+      </figure>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <div class="about">
+        <figure class="portrait">
+          <img src="images/photo1.jpg" width="708" height="1536" loading="lazy" alt="Suhaib Omar in a blue suit, white shirt and red tie, wearing sunglasses and smiling">
+        </figure>
+        <div>
+          <p class="big">Technology that keeps systems connected.</p>
+          <p>I am an IT and aviation communications professional with hands-on experience in network infrastructure, technical operations, systems administration and software development.</p>
+          <p>My work and learning focus on dependable communication systems, resilient infrastructure and practical technology for aviation.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="expertise">
+      <h2>Where I work</h2>
+      <div class="expertise">
+        <div class="row cns"><h3>CNS and radio communications</h3><p>Aviation communication systems, VHF radio operations, radio troubleshooting and communications infrastructure.</p></div>
+        <div class="row cns"><h3>Surveillance and operational systems</h3><p>Technical support and ongoing learning across aviation surveillance and operational systems.</p></div>
+        <div class="row"><h3>Network infrastructure</h3><p>LAN and WAN, switching, routing, wireless networks, connectivity troubleshooting and infrastructure support.</p></div>
+        <div class="row"><h3>Systems and IT support</h3><p>Hardware, operating systems, CCTV, backups, user support and system maintenance.</p></div>
+        <div class="row"><h3>Software and databases</h3><p>Web application development, database design, SQL and practical automation.</p></div>
+        <div class="row"><h3>Cybersecurity</h3><p>Security fundamentals, network protection, system hardening and continuous learning.</p></div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="strips" id="strips">
+        <article class="strip y" style="--i:0">
+          <div class="stub">Now</div>
+          <div class="strip-body">
+            <h3>CNS Engineer, civil aviation and airport development</h3>
+            <p>Supporting CNS technical operations and aviation communication infrastructure, troubleshooting systems and building deeper expertise in air navigation technology.</p>
+            <div class="fields"><span>CNS</span><span>VHF</span><span>Airport</span></div>
+          </div>
+        </article>
+        <article class="strip b" style="--i:1">
+          <div class="stub">Before</div>
+          <div class="strip-body">
+            <h3>ICT technical support and infrastructure</h3>
+            <p>IT support, network infrastructure, CCTV, equipment maintenance, system troubleshooting and operational technology support.</p>
+            <div class="fields"><span>ICT</span><span>CCTV</span><span>Networks</span></div>
+          </div>
+        </article>
+        <article class="strip p" style="--i:2">
+          <div class="stub">Earlier</div>
+          <div class="strip-body">
+            <h3>Network technician and web development</h3>
+            <p>Network installations, cabling, wireless, CCTV, web application development and database administration.</p>
+            <div class="fields"><span>Cabling</span><span>Wireless</span><span>Web</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="work">
+      <h2>On the job</h2>
+      <div class="bench">
+        <figure class="a">
+          <img src="images/photo3.jpg" width="1536" height="708" loading="lazy" alt="Suhaib Omar seated at a desk covered with precision tools and open hardware, with a window behind him">
+          <figcaption><b>Hands-on repair and troubleshooting.</b> Bench work with a full toolkit.</figcaption>
+        </figure>
+        <div class="stack">
+          <figure>
+            <img src="images/photo2.jpg" width="1536" height="708" loading="lazy" alt="Suhaib Omar next to a new desktop monitor and a laser printer being set up">
+            <figcaption><b>Workstation setup.</b> Technical support and installs.</figcaption>
+          </figure>
+          <figure>
+            <img src="images/photo5.jpg" width="1536" height="708" loading="lazy" alt="Overhead view of a desk with an open toolkit, a laptop and a keyboard, with Suhaib Omar in the corner">
+            <figcaption><b>Practical technical work.</b> Tools, parts and diagnostics.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills and certifications</h2>
+      <div class="certs">
+        <div class="cert"><b>CCNA</b><span>Cisco<br>networking</span></div>
+        <div class="cert"><b>CompTIA A+</b><span>IT technician<br>foundations</span></div>
+      </div>
+      <div class="skillgrid">
+        <div>
+          <h3>Aviation and networks</h3>
+          <ul><li>CNS systems</li><li>VHF communications</li><li>Networking</li><li>CCTV</li><li>Cybersecurity</li></ul>
+        </div>
+        <div>
+          <h3>Systems and support</h3>
+          <ul><li>IT technician work</li><li>Technical support</li><li>Windows</li></ul>
+        </div>
+        <div>
+          <h3>Software and data</h3>
+          <ul><li>SQL, PostgreSQL, MySQL</li><li>C# and .NET</li><li>PHP</li><li>JavaScript</li><li>HTML and CSS</li></ul>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <section class="contact-band" id="contact">
+    <div class="wrap cols">
+      <h2>Let&rsquo;s connect.</h2>
+      <div>
+        <p>Interested in aviation technology, CNS systems, IT infrastructure or collaborative projects? Send me a message.</p>
+        <div class="actions" style="margin-top:0">
+          <a class="btn solid" href="mailto:Suhaybcumar3@gmail.com">Email me</a>
+          <a class="btn line" href="#home">Back to top</a>
+        </div>
+      </div>
+    </div>
+    <footer class="foot"><div class="wrap"><span>&copy; <span id="year"></span> Suhaib Omar</span><span>CNS and IT engineering</span></div></footer>
+  </section>
+</main>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+(function () {
+  var strips = document.getElementById('strips');
+  if (!strips || !('IntersectionObserver' in window)) return;
+  document.documentElement.classList.add('js');
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { strips.classList.add('in'); io.disconnect(); }
+    });
+  }, { threshold: 0.2 });
+  io.observe(strips);
+})();
+</script>
+</body>
+</html>
